@@ -99,7 +99,7 @@ With fictional data, try an invalid draft, a valid draft with surrounding whites
 4. Show how a record-scoped guard and an alternate key solve different problems: nested re-entry and duplicate rows.
 5. In a sandbox walkthrough, demonstrate a blocked approval and then an approval that writes exactly one approval row.
 
-The [CI workflow](.github/workflows/ci.yml) runs the same build and tests on a Windows runner. A working deployment and the first hosted workflow run must be verified separately.
+The [CI workflow](.github/workflows/ci.yml) runs the same build and tests on a Windows runner. The [successful hosted run](https://github.com/JGabriel1804/dynamics365-plugin-toolkit/actions/runs/47200419924) compiled the library and passed all 23 offline tests. Deployment and validation in a real Dataverse environment are still pending.
 
 [Professional portfolio](https://portfolio-profissional-alpha-five.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)
 

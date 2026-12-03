@@ -99,7 +99,7 @@ Com dados fictícios, teste um rascunho inválido, um título com espaços extra
 4. Mostre como o marcador por proposta trata a reentrada e a chave alternativa evita linhas duplicadas.
 5. Em sandbox, demonstre uma aprovação bloqueada e outra que cria uma única linha de aprovação.
 
-O [workflow de CI](.github/workflows/ci.yml) executa o mesmo build e os testes em Windows. O primeiro workflow hospedado e o funcionamento no Dataverse devem ser validados separadamente.
+O [workflow de CI](.github/workflows/ci.yml) executa o mesmo build e os testes em Windows. A [execução hospedada bem-sucedida](https://github.com/JGabriel1804/dynamics365-plugin-toolkit/actions/runs/47200419924) compilou a biblioteca e aprovou os 23 testes offline. A instalação e a validação em Dataverse real continuam pendentes.
 
 [Portfólio profissional](https://portfolio-profissional-alpha-five.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3ogabrielsouza1804/)
 
