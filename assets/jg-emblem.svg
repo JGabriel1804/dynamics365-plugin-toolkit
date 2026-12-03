@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-labelledby="logo-title">
+<title id="logo-title">JG — Technology Emblem</title>
+<defs><linearGradient id="jg-gradient" x1="0" x2="1" y1="0" y2=".9" gradientUnits="objectBoundingBox"><stop stop-color="#82B3FF"/><stop offset="1" stop-color="#A5A5F5"/></linearGradient></defs>
+<g transform="translate(4 4)" fill="url(#jg-gradient)"><path fill-rule="evenodd" d="M18 3h63l16 16v63L82 97H20L3 80V18Zm4 8L11 22v54l13 13h54l11-11V23L77 11Z"/><path d="M24 29h30l-8 9v23L34 73H24l-8-8 6-7 6 6h3l6-6V38H24Z"/><path d="M52 29h19l12 12-7 7-9-10H55l-9 10v9l7 7h15l5-5v-4H60v-9h22v18L72 74H49L37 62V44Z"/></g>
+</svg>
